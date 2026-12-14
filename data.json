@@ -1,0 +1,7458 @@
+{
+  "fuente": "Google Sheets · pestañas obras + ITDT + parakultural + teatro abierto",
+  "puestas": [
+    {
+      "id": "la-omision-de-la-familia-coleman-claudio-tolcachir",
+      "obra": "La Omisión de la familia Coleman",
+      "autoria": [
+        "Claudio Tolcachir"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Claudio Tolcachir"
+      ],
+      "elenco": [
+        "Jorge Castaño",
+        "Tamara Kiper",
+        "Inda Lavalle",
+        "Cristina Maresca",
+        "Miriam Odorico",
+        "Gonzalo Ruiz",
+        "Fernando Sala",
+        "Juan Zuluaga Bolivar"
+      ],
+      "salas": [
+        {
+          "sala": "Timbre 4",
+          "periodos": [
+            [
+              2005,
+              2008
+            ],
+            [
+              2010,
+              2014
+            ],
+            [
+              2020,
+              2026
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro Solis",
+          "periodos": [
+            [
+              2009,
+              2009
+            ]
+          ]
+        },
+        {
+          "sala": "Centro Cultural Parque España - CCPE/AECI",
+          "periodos": [
+            [
+              2009,
+              2009
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro Borrás",
+          "periodos": [
+            [
+              2011,
+              2011
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro Auditorium Centro Provincial de las Artes",
+          "periodos": [
+            [
+              2013,
+              2013
+            ],
+            [
+              2025,
+              2025
+            ]
+          ]
+        },
+        {
+          "sala": "Banfield Teatro Ensamble",
+          "periodos": [
+            [
+              2013,
+              2014
+            ]
+          ]
+        },
+        {
+          "sala": "Paseo La Plaza",
+          "periodos": [
+            [
+              2014,
+              2017
+            ],
+            [
+              2019,
+              2019
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro San Martín",
+          "periodos": [
+            [
+              2014,
+              2014
+            ]
+          ]
+        },
+        {
+          "sala": "Sociedad Italiana de Morón",
+          "periodos": [
+            [
+              2016,
+              2016
+            ]
+          ]
+        },
+        {
+          "sala": "Cine Teatro York",
+          "periodos": [
+            [
+              2016,
+              2016
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro Metropolitan Sura",
+          "periodos": [
+            [
+              2017,
+              2018
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro Estudio de las Artes",
+          "periodos": [
+            [
+              2020,
+              2020
+            ]
+          ]
+        }
+      ],
+      "desde": 2005,
+      "hasta": 2026,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Timbre 4"
+          ]
+        },
+        {
+          "rol": "Producción Ejecutiva",
+          "personas": [
+            "Maxime Seugé",
+            "Jonathan Zak"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Ricardo Sica"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Giampaolo Samá"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Gonzalo Ruiz",
+            "Macarena Trigo"
+          ]
+        },
+        {
+          "rol": "Asistencia de Producción",
+          "personas": [
+            "Nadia Tallon"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "rojos-globos-rojos-rubens-correa",
+      "obra": "Rojos Globos Rojos",
+      "autoria": [
+        "Eduardo Tato Pavlovsky"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Rubens Correa",
+        "Javier Margulis"
+      ],
+      "elenco": [
+        "Susana Evans",
+        "Elvira Onetto",
+        "Eduardo Tato Pavlovsky"
+      ],
+      "salas": [
+        {
+          "sala": "Babilonia",
+          "periodos": [
+            [
+              1994,
+              1994
+            ]
+          ]
+        }
+      ],
+      "desde": 1994,
+      "hasta": 1994,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Babilonia"
+          ]
+        },
+        {
+          "rol": "Producción Ejecutiva",
+          "personas": [
+            "Graciela Casabé",
+            "Javier Grosman",
+            "Carlos Villalba Welsh"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Alberto Negrín"
+          ]
+        },
+        {
+          "rol": "Realización de Escenografía",
+          "personas": [
+            "Jorge Flores"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Alberto Negrín"
+          ]
+        },
+        {
+          "rol": "Realización de Vestuario",
+          "personas": [
+            "Alfredo Bologna",
+            "Susana Quiroga"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Rubens Correa",
+            "Javier Margulis"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Martín Pavlovsky"
+          ]
+        },
+        {
+          "rol": "Operación Técnica",
+          "personas": [
+            "Mariano Franco",
+            "Marco Pastorino"
+          ]
+        },
+        {
+          "rol": "Coreografía",
+          "personas": [
+            "Mariana Bellotto (Asistente)"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Magdalena Viggiani"
+          ]
+        },
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Pablo Rubin"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Julio Cardozo"
+          ]
+        },
+        {
+          "rol": "Asistencia de Producción",
+          "personas": [
+            "Carolina Simón"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "rojos-globos-rojos-daniel-lambertini",
+      "obra": "Rojos Globos Rojos",
+      "autoria": [
+        "Eduardo Tato Pavlovsky"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Daniel Lambertini"
+      ],
+      "elenco": [
+        "Angel Ballestrini",
+        "Andrea Chulak",
+        "Teresita Rizzi"
+      ],
+      "salas": [
+        {
+          "sala": "El Caldero Teatro Estudio",
+          "periodos": [
+            [
+              2008,
+              2009
+            ]
+          ]
+        }
+      ],
+      "desde": 2008,
+      "hasta": 2009,
+      "creditos": [
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Rodrigo Parise"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Rodrigo Parise"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "rojos-globos-rojos-ro-larroca",
+      "obra": "Rojos Globos Rojos",
+      "autoria": [
+        "Eduardo Tato Pavlovsky"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Ro Larroca"
+      ],
+      "elenco": [
+        "Ro Larroca",
+        "Miguel Angel Polizzi",
+        "Mara Porta"
+      ],
+      "salas": [
+        {
+          "sala": "EMAD",
+          "periodos": [
+            [
+              2016,
+              2016
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro La Ranchería",
+          "periodos": [
+            [
+              2016,
+              2016
+            ]
+          ]
+        },
+        {
+          "sala": "Delborde Espacio Teatral",
+          "periodos": [
+            [
+              2017,
+              2017
+            ]
+          ]
+        },
+        {
+          "sala": "Espacio Cultural Urbano",
+          "periodos": [
+            [
+              2019,
+              2019
+            ]
+          ]
+        },
+        {
+          "sala": "La Vieja Guardia",
+          "periodos": [
+            [
+              2024,
+              2024
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro Azul",
+          "periodos": [
+            [
+              2024,
+              2024
+            ]
+          ]
+        }
+      ],
+      "desde": 2016,
+      "hasta": 2024,
+      "creditos": [
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Jorge Thefs"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Aldana Ayala"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Alejandro E. Rodriguez"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "rojos-globos-rojos-roman-caracciolo",
+      "obra": "Rojos Globos Rojos",
+      "autoria": [
+        "Eduardo Tato Pavlovsky"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Román Caracciolo"
+      ],
+      "elenco": [
+        "Marcelo Di Gennaro",
+        "Sandra Galvalicio (Voz en Off)"
+      ],
+      "salas": [
+        {
+          "sala": "Auditorio Mauricio López",
+          "periodos": [
+            [
+              2017,
+              2017
+            ]
+          ]
+        }
+      ],
+      "desde": 2017,
+      "hasta": 2017,
+      "creditos": [
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Silvina Lenkic"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Román Caracciolo"
+          ]
+        },
+        {
+          "rol": "Operación Técnica",
+          "personas": [
+            "Emmanuel Rodriguez"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Sandra Galvalicio"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "rojos-globos-rojos-christian-forteza",
+      "obra": "Rojos Globos Rojos",
+      "autoria": [
+        "Eduardo Tato Pavlovsky"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Christian Forteza"
+      ],
+      "direccion": [
+        "Christian Forteza"
+      ],
+      "elenco": [
+        "Marta Igarza",
+        "Jorge Lorenzo",
+        "Lorena Penón",
+        "Gabriela Perera",
+        "Raúl Rizzo"
+      ],
+      "salas": [
+        {
+          "sala": "Centro Cultural de la Cooperación",
+          "periodos": [
+            [
+              2018,
+              2021
+            ],
+            [
+              2024,
+              2025
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro Estudio de las Artes",
+          "periodos": [
+            [
+              2019,
+              2019
+            ]
+          ]
+        },
+        {
+          "sala": "Espacio IFT",
+          "periodos": [
+            [
+              2019,
+              2019
+            ]
+          ]
+        },
+        {
+          "sala": "Fundación Sagai",
+          "periodos": [
+            [
+              2025,
+              2025
+            ]
+          ]
+        },
+        {
+          "sala": "Tiempos de Memoria",
+          "periodos": [
+            [
+              2026,
+              2026
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro de Repertorio",
+          "periodos": [
+            [
+              2026,
+              2026
+            ]
+          ]
+        }
+      ],
+      "desde": 2018,
+      "hasta": 2026,
+      "creditos": [
+        {
+          "rol": "Producción Ejecutiva",
+          "personas": [
+            "Elena Irene Avena"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Mario Pera Ochoa"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Horacio Novelle"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Elena Irene Avena"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Sebastián Ochoa"
+          ]
+        },
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Claudio Medín"
+          ]
+        },
+        {
+          "rol": "Prensa",
+          "personas": [
+            "Natalia Bocca"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Elena Irene Avena",
+            "Julio Alberto Pallares"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "rojos-globos-rojos-francisco-alonso",
+      "obra": "Rojos Globos Rojos",
+      "autoria": [
+        "Eduardo Tato Pavlovsky"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Francisco Alonso"
+      ],
+      "elenco": [
+        "Estela Maris Arguello",
+        "Diego Bollero",
+        "Laura Fuster"
+      ],
+      "salas": [
+        {
+          "sala": "La Orilla Infinita",
+          "periodos": [
+            [
+              2026,
+              2026
+            ]
+          ]
+        }
+      ],
+      "desde": 2026,
+      "hasta": 2026,
+      "creditos": [
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Ignacio Almeyda"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Lorena Salvaggio"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Ignacio Almeyda"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Claudio Logiudice"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Daniel Carballido"
+          ]
+        },
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Fernando Galassi"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "la-pilarcita-maria-marull",
+      "obra": "La Pilarcita",
+      "autoria": [
+        "María Marull"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "María Marull"
+      ],
+      "elenco": [
+        "Agustina Cabo",
+        "Julia Catalá",
+        "Mercedes Moltedo",
+        "Julián Rodríguez Rona",
+        "Francisco Ruiz Barlett"
+      ],
+      "salas": [
+        {
+          "sala": "CC Domingo Faustino Sarmiento",
+          "periodos": [
+            [
+              2015,
+              2015
+            ]
+          ]
+        },
+        {
+          "sala": "El Camarín de las Musas",
+          "periodos": [
+            [
+              2015,
+              2026
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro El Taller",
+          "periodos": [
+            [
+              2016,
+              2016
+            ]
+          ]
+        },
+        {
+          "sala": "La Gloriosa",
+          "periodos": [
+            [
+              2016,
+              2016
+            ]
+          ]
+        }
+      ],
+      "desde": 2015,
+      "hasta": 2026,
+      "creditos": [
+        {
+          "rol": "Producción Ejecutiva",
+          "personas": [
+            "Cecilia Santos"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Jam Monti"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Matías Sendón"
+          ]
+        },
+        {
+          "rol": "Diseño del Espacio",
+          "personas": [
+            "José Escobar",
+            "Alicia Leloutre"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Sebastián Arpesella"
+          ]
+        },
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Natalia Milazzo"
+          ]
+        },
+        {
+          "rol": "Prensa",
+          "personas": [
+            "Carolina Alfonso"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Alejandra D’Elia"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Teatro",
+        "Comedia",
+        "Artes Escénicas"
+      ]
+    },
+    {
+      "id": "la-pilarcita-erica-gomez",
+      "obra": "La Pilarcita",
+      "autoria": [
+        "María Marull"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Erica Gomez"
+      ],
+      "elenco": [
+        "Diego Gómez",
+        "Aixa González García",
+        "Josefina Ormeño",
+        "Cintia Zolorza"
+      ],
+      "salas": [
+        {
+          "sala": "La Nave Cultural",
+          "periodos": [
+            [
+              2025,
+              2025
+            ]
+          ]
+        },
+        {
+          "sala": "Sala Ana Frank",
+          "periodos": [
+            [
+              2025,
+              2025
+            ]
+          ]
+        }
+      ],
+      "desde": 2025,
+      "hasta": 2025,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Erica Gomez"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Sol Castillo",
+            "Leandro Recabarren"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Rosa Vargas"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Javier Leda"
+          ]
+        },
+        {
+          "rol": "Operación Técnica",
+          "personas": [
+            "Gastón Rivera"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Damian Soloducha"
+          ]
+        },
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Sol Murano"
+          ]
+        },
+        {
+          "rol": "Prensa",
+          "personas": [
+            "Carolina Alfonso"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Celeste Rodriguez de Mesa",
+            "Rosa Vargas"
+          ]
+        },
+        {
+          "rol": "Asistencia de Producción",
+          "personas": [
+            "Celeste Rodriguez de Mesa",
+            "Rosa Vargas"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Teatro",
+        "Comedia",
+        "Artes Escénicas"
+      ]
+    },
+    {
+      "id": "un-poyo-rojo-hermes-gaido",
+      "obra": "Un Poyo Rojo",
+      "autoria": [
+        "Nicolás Poggi",
+        "Luciano Rosso"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Hermes Gaido"
+      ],
+      "elenco": [
+        "Alfonso Barón",
+        "Nicolás Poggi",
+        "Luciano Rosso"
+      ],
+      "salas": [
+        {
+          "sala": "Centro Cultural Laboratorio",
+          "periodos": [
+            [
+              2009,
+              2009
+            ]
+          ]
+        },
+        {
+          "sala": "Museo Municipal de Bellas Artes Dr. Urbano Poggi",
+          "periodos": [
+            [
+              2009,
+              2009
+            ]
+          ]
+        },
+        {
+          "sala": "Espacio Cultural Pata de Ganso",
+          "periodos": [
+            [
+              2010,
+              2010
+            ]
+          ]
+        },
+        {
+          "sala": "Centro Cultural Recoleta",
+          "periodos": [
+            [
+              2010,
+              2010
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro del Perro",
+          "periodos": [
+            [
+              2011,
+              2014
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro El Cubo",
+          "periodos": [
+            [
+              2011,
+              2011
+            ]
+          ]
+        },
+        {
+          "sala": "La Caja Mágica",
+          "periodos": [
+            [
+              2012,
+              2012
+            ]
+          ]
+        },
+        {
+          "sala": "Centro Cultural",
+          "periodos": [
+            [
+              2012,
+              2012
+            ]
+          ]
+        },
+        {
+          "sala": "La Herrería",
+          "periodos": [
+            [
+              2013,
+              2013
+            ]
+          ]
+        },
+        {
+          "sala": "Ciudad Cultural Konex",
+          "periodos": [
+            [
+              2013,
+              2013
+            ]
+          ]
+        },
+        {
+          "sala": "El Galpón de Guevara",
+          "periodos": [
+            [
+              2014,
+              2016
+            ]
+          ]
+        },
+        {
+          "sala": "Centro Cultural de La Cooperación",
+          "periodos": [
+            [
+              2015,
+              2015
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro Caminito",
+          "periodos": [
+            [
+              2016,
+              2016
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro Municipal la Comedia",
+          "periodos": [
+            [
+              2016,
+              2016
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro Metropolitan Sura",
+          "periodos": [
+            [
+              2024,
+              2026
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro de la Reforma",
+          "periodos": [
+            [
+              2026,
+              2026
+            ]
+          ]
+        }
+      ],
+      "desde": 2009,
+      "hasta": 2026,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Poyo Rojo / Timbre 4"
+          ]
+        },
+        {
+          "rol": "Producción Ejecutiva",
+          "personas": [
+            "Maxime Seugé",
+            "Jonathan Zak"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Hermes Gaido"
+          ]
+        },
+        {
+          "rol": "Coreografía",
+          "personas": [
+            "Nicolás Poggi",
+            "Luciano Rosso"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Ishka Michocka",
+            "Magui Pichinini",
+            "Gentileza Prensa"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Danza"
+      ]
+    },
+    {
+      "id": "el-sonido-javier-daulte",
+      "obra": "El Sonido",
+      "autoria": [
+        "Javier Daulte"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Javier Daulte"
+      ],
+      "elenco": [
+        "Ramiro Delgado",
+        "Julia Gárriz",
+        "Jorge Gentile",
+        "Lu Grasso",
+        "Silvina Katz",
+        "Paula Manzone",
+        "Agustín Meneses",
+        "Marcelo Pozzi",
+        "William Prociuk",
+        "María Villar"
+      ],
+      "salas": [
+        {
+          "sala": "Espacio Callejón",
+          "periodos": [
+            [
+              2023,
+              2025
+            ]
+          ]
+        },
+        {
+          "sala": "Dynamo Teatro",
+          "periodos": [
+            [
+              2024,
+              2024
+            ]
+          ]
+        },
+        {
+          "sala": "Centro Cultural Borges",
+          "periodos": [
+            [
+              2024,
+              2024
+            ]
+          ]
+        },
+        {
+          "sala": "Dumont 4040",
+          "periodos": [
+            [
+              2025,
+              2025
+            ]
+          ]
+        }
+      ],
+      "desde": 2023,
+      "hasta": 2025,
+      "creditos": [
+        {
+          "rol": "Producción Ejecutiva",
+          "personas": [
+            "Zoilo Garcés"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "José Escobar"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Ana Markanian",
+            "Julia Seras Rodríguez (Asistente)"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Sebastián Francia"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Fernando Albinarrate"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Atomobit",
+            "Ato A"
+          ]
+        },
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Laura Tavacca"
+          ]
+        },
+        {
+          "rol": "Prensa",
+          "personas": [
+            "Duche&Zarate"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "dinamo-melisa-hermida",
+      "obra": "Dínamo",
+      "autoria": [
+        "Melisa Hermida",
+        "Lautaro Perotti",
+        "Claudio Tolcachir"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Melisa Hermida",
+        "Lautaro Perotti",
+        "Claudio Tolcachir"
+      ],
+      "elenco": [
+        "Marta Lubos",
+        "Daniela Pal",
+        "Paula Ransenberg"
+      ],
+      "salas": [
+        {
+          "sala": "Timbre 4",
+          "periodos": [
+            [
+              2015,
+              2018
+            ],
+            [
+              2020,
+              2020
+            ]
+          ]
+        }
+      ],
+      "desde": 2015,
+      "hasta": 2020,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Timbre 4"
+          ]
+        },
+        {
+          "rol": "Producción Ejecutiva",
+          "personas": [
+            "Maxime Seugé",
+            "Jonathan Zak"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Gonzalo Cordoba Estevez"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Pepe Uría",
+            "Camila Castro (Asistente)"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Ricardo Sica",
+            "Lucia Feijoó (Asistente)"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Joaquín Segade",
+            "José Binetti (Asistente)"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Sebastián Arpesella"
+          ]
+        },
+        {
+          "rol": "Prensa",
+          "personas": [
+            "Marisol Cambre"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "María García de Oteyza"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "emilia-claudio-tolcachir",
+      "obra": "Emilia",
+      "autoria": [
+        "Claudio Tolcachir"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Claudio Tolcachir"
+      ],
+      "elenco": [
+        "Daniel Begino",
+        "Elena Boggan",
+        "Leandro Calderone",
+        "Adriana Ferrer",
+        "Francisco Lumerman"
+      ],
+      "salas": [
+        {
+          "sala": "Banfield Teatro Ensamble",
+          "periodos": [
+            [
+              2013,
+              2013
+            ]
+          ]
+        },
+        {
+          "sala": "TImbre 4",
+          "periodos": [
+            [
+              2013,
+              2015
+            ],
+            [
+              2020,
+              2020
+            ]
+          ]
+        },
+        {
+          "sala": "Teatro Auditorium Centro Provincial de las Artes",
+          "periodos": [
+            [
+              2014,
+              2014
+            ]
+          ]
+        },
+        {
+          "sala": "EntreTelones - Espacio Teatral",
+          "periodos": [
+            [
+              2020,
+              2020
+            ]
+          ]
+        }
+      ],
+      "desde": 2013,
+      "hasta": 2020,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Timbre4",
+            "Festival Internacional de Teatro Santiago a Mil",
+            "Centro Cultural San Martín"
+          ]
+        },
+        {
+          "rol": "Producción Ejecutiva",
+          "personas": [
+            "Maxime Seugé",
+            "Jonathan Zak"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Gonzalo Cordoba Estevez"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Ricardo Sica"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Andrea Dainef"
+          ]
+        },
+        {
+          "rol": "Prensa",
+          "personas": [
+            "Marisol Cambre"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Gonzalo Cordoba Estevez"
+          ]
+        },
+        {
+          "rol": "Asistencia de Producción",
+          "personas": [
+            "Carolina Fischer",
+            "Natalia Mesía"
+          ]
+        }
+      ],
+      "fenomeno": "Contemporáneo",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "tercer-cuerpo-claudio-tolcachir",
+      "obra": "Tercer Cuerpo",
+      "autoria": [
+        "Claudio Tolcachir"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Claudio Tolcachir"
+      ],
+      "elenco": [
+        "Hernan Grinstein",
+        "Magui Grondona",
+        "Melisa Hermida",
+        "Laura Lértora",
+        "José María Marcos",
+        "Daniela Pal"
+      ],
+      "salas": [
+        {
+          "sala": "Timbre 4",
+          "periodos": [
+            [
+              2008,
+              2020
+            ]
+          ]
+        }
+      ],
+      "desde": 2008,
+      "hasta": 2020,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Timbre 4",
+            "Festival Internacional de Teatro Santiago a Mil",
+            "Centro Cultural San Martín"
+          ]
+        },
+        {
+          "rol": "Producción Ejecutiva",
+          "personas": [
+            "Maxime Seugé",
+            "Jonathan Zak"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Gonzalo Cordoba Estevez"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Gonzalo Cordoba Estevez"
+          ]
+        },
+        {
+          "rol": "Diseño del Espacio",
+          "personas": [
+            "Claudio Tolcachir"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Giampaolo Samá"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Melisa Hermida"
+          ]
+        }
+      ],
+      "fenomeno": "",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "tercer-cuerpo-juan-pablo-moreno",
+      "obra": "Tercer Cuerpo",
+      "autoria": [
+        "Claudio Tolcachir"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Juan Pablo Moreno"
+      ],
+      "elenco": [
+        "Levón Arakelian",
+        "Andrea Arostegui",
+        "Paula Botana",
+        "Jimena Etchandy",
+        "Carlos Martínez",
+        "Carolina Piñeyro"
+      ],
+      "salas": [
+        {
+          "sala": "Centro Cultural Hieronymus Bosch",
+          "periodos": [
+            [
+              2012,
+              2012
+            ],
+            [
+              2014,
+              2014
+            ]
+          ]
+        }
+      ],
+      "desde": 2012,
+      "hasta": 2014,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Timbre 4",
+            "Festival Internacional de Teatro Santiago a Mil",
+            "Centro Cultural San Martín"
+          ]
+        }
+      ],
+      "fenomeno": "",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "tercer-cuerpo-martin-blanco",
+      "obra": "Tercer Cuerpo",
+      "autoria": [
+        "Claudio Tolcachir"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Martín Blanco"
+      ],
+      "elenco": [
+        "Geronimo Bognanni",
+        "Pato Botte",
+        "Florencia Brizuela",
+        "Ines Fernandez Cabral",
+        "Marcos Santi"
+      ],
+      "salas": [
+        {
+          "sala": "ODISEIA",
+          "periodos": [
+            [
+              2023,
+              2023
+            ]
+          ]
+        }
+      ],
+      "desde": 2023,
+      "hasta": 2023,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Timbre 4",
+            "Festival Internacional de Teatro Santiago a Mil",
+            "Centro Cultural San Martín"
+          ]
+        }
+      ],
+      "fenomeno": "",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "tercer-cuerpo-diego-garcia-lorente",
+      "obra": "Tercer Cuerpo",
+      "autoria": [
+        "Claudio Tolcachir"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Diego Garcia Lorente"
+      ],
+      "elenco": [
+        "Vanina Alonso",
+        "Luna Milena Córdoba",
+        "Diego Maui Romero",
+        "Gaston Rossi",
+        "Laura Sánchez"
+      ],
+      "salas": [
+        {
+          "sala": "El Club del Teatro",
+          "periodos": [
+            [
+              2024,
+              2026
+            ]
+          ]
+        }
+      ],
+      "desde": 2024,
+      "hasta": 2026,
+      "creditos": [
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Claudia Lorente"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Claudia Lorente"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Gustavo Martincic"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Esteban Blanco"
+          ]
+        },
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Vanina Alonso",
+            "Diego Maui Romero"
+          ]
+        }
+      ],
+      "fenomeno": "",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-viento-en-un-violin-claudio-tolcachir",
+      "obra": "El viento en un violín",
+      "autoria": [
+        "Claudio Tolcachir"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Claudio Tolcachir"
+      ],
+      "elenco": [
+        "Araceli Dvoskin",
+        "Tamara Kiper",
+        "Inda Lavalle",
+        "Miriam Odorico",
+        "Lautaro Perotti",
+        "Paula Ransenberg",
+        "Mimi Rodriguez",
+        "Gonzalo Ruiz"
+      ],
+      "salas": [
+        {
+          "sala": "Timbre 4",
+          "periodos": [
+            [
+              2011,
+              2014
+            ],
+            [
+              2020,
+              2020
+            ]
+          ]
+        },
+        {
+          "sala": "Paseo la Plaza",
+          "periodos": [
+            [
+              2015,
+              2015
+            ]
+          ]
+        }
+      ],
+      "desde": 2011,
+      "hasta": 2020,
+      "creditos": [
+        {
+          "rol": "Producción Ejecutiva",
+          "personas": [
+            "Maxime Seugé",
+            "Jonathan Zak"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Gonzalo Cordoba Estevez"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Cesar Taibo"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Omar Possemato"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Giampaolo Samá"
+          ]
+        },
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Johanna Wolf"
+          ]
+        },
+        {
+          "rol": "Prensa",
+          "personas": [
+            "Marisol Cambre"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Melisa Hermida"
+          ]
+        }
+      ],
+      "fenomeno": "",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-viento-en-un-violin-matias-benedetti",
+      "obra": "El viento en un violín",
+      "autoria": [
+        "Claudio Tolcachir"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Matías Benedetti"
+      ],
+      "elenco": [
+        "Irene Gonnet",
+        "Marcos Levisman",
+        "Nardo Páez",
+        "Sandra Stuto",
+        "Nerea Von Scheidt",
+        "Sol Zavala"
+      ],
+      "salas": [
+        {
+          "sala": "Espacio Máscara",
+          "periodos": [
+            [
+              2016,
+              2016
+            ]
+          ]
+        }
+      ],
+      "desde": 2016,
+      "hasta": 2016,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "La Glorieta"
+          ]
+        },
+        {
+          "rol": "Producción Ejecutiva",
+          "personas": [
+            "Jorgelina Santi"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Nerea Von Scheidt"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Nerea Von Scheidt"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Jorgelina Santi"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Jorgelina Santi"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Matías Castro"
+          ]
+        },
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Melina Bellatti",
+            "Vale Braceras Funes"
+          ]
+        },
+        {
+          "rol": "Prensa",
+          "personas": [
+            "Flor Castro"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Vittorio Falco"
+          ]
+        }
+      ],
+      "fenomeno": "",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-viento-en-un-violin-alicia-cruz",
+      "obra": "El viento en un violín",
+      "autoria": [
+        "Claudio Tolcachir"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Alicia Cruz",
+        "Gonzalo Uritzberea"
+      ],
+      "elenco": [
+        "Vanina Alonso",
+        "Carla Bagu",
+        "Pula Calleja",
+        "Florencia Demarchi",
+        "Juanma Fernandez",
+        "Diego Maui Romero"
+      ],
+      "salas": [
+        {
+          "sala": "El Club del Teatro - Ciclo Escenas Alternativas",
+          "periodos": [
+            [
+              2023,
+              2023
+            ]
+          ]
+        }
+      ],
+      "desde": 2023,
+      "hasta": 2023,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Los Veleros"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Alejandra Vilar"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Florencia Demarchi"
+          ]
+        }
+      ],
+      "fenomeno": "",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-viento-en-un-violin-jorge-nayach-diguardi",
+      "obra": "El viento en un violín",
+      "autoria": [
+        "Claudio Tolcachir"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Jorge Nayach Diguardi"
+      ],
+      "elenco": [
+        "Federico Bussinelli",
+        "Silvia Dipaul",
+        "Malena Kaiser Portada",
+        "Diego Martínez Leotta",
+        "Sílvia Paccione",
+        "Ornela Pulido"
+      ],
+      "salas": [
+        {
+          "sala": "Asociación Teatristas del Sur",
+          "periodos": [
+            [
+              2025,
+              2025
+            ]
+          ]
+        }
+      ],
+      "desde": 2025,
+      "hasta": 2025,
+      "creditos": [],
+      "fenomeno": "",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-viento-en-un-violin-sosa-frende",
+      "obra": "El viento en un violín",
+      "autoria": [
+        "Claudio Tolcachir"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Sosa Frende"
+      ],
+      "elenco": [
+        "Alicia Baudor",
+        "Jorge Luis Casais",
+        "Carla Fonseca",
+        "Noelia Lee",
+        "Oso Malfitano",
+        "Guadalupe Malisan"
+      ],
+      "salas": [
+        {
+          "sala": "Patio de Actores",
+          "periodos": [
+            [
+              2025,
+              2025
+            ]
+          ]
+        },
+        {
+          "sala": "Almagna Teatro",
+          "periodos": [
+            [
+              2026,
+              2026
+            ]
+          ]
+        }
+      ],
+      "desde": 2025,
+      "hasta": 2026,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Rebound Producciones"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Sabrina López Hovhannessian",
+            "Jimena Nicole Pascuali (Asistente)",
+            "Nadia Fernanda Horta Giraldo (Colaboración)"
+          ]
+        },
+        {
+          "rol": "Realización de Escenografía",
+          "personas": [
+            "Marcelo Capasso",
+            "Ricky Gonzalez",
+            "Jimena Nicole Pascuali"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Sabrina López Hovhannessian",
+            "Jimena Nicole Pascuali (Asistente)",
+            "Nadia Fernanda Horta Giraldo (Colaboración)"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Ricardo Sica"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Dario Messina"
+          ]
+        },
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Juanma Docampo",
+            "Adrian Cardoso (Edición Audiovisual)"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Candela Basante",
+            "Gonzalo Pittaluga"
+          ]
+        },
+        {
+          "rol": "Asistencia de Producción",
+          "personas": [
+            "Candela Basante"
+          ]
+        }
+      ],
+      "fenomeno": "",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "adaptacion-de-la-mujer-puerca-de-santiago-loza-lisandro-rodriguez-22",
+      "obra": "adaptación de \"La mujer puerca\", de Santiago Loza - Lisandro Rodriguez",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [],
+      "elenco": [],
+      "salas": [],
+      "desde": null,
+      "hasta": null,
+      "creditos": [],
+      "fenomeno": "",
+      "clasificacion": []
+    },
+    {
+      "id": "cinthia-interminable-juan-coulasso-23",
+      "obra": "Cinthia interminable (Juan Coulasso)",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [],
+      "elenco": [],
+      "salas": [],
+      "desde": null,
+      "hasta": null,
+      "creditos": [],
+      "fenomeno": "",
+      "clasificacion": []
+    },
+    {
+      "id": "el-mundo-es-mas-fuerte-que-yo-juan-coulasso-24",
+      "obra": "El mundo es más fuerte que yo (Juan Coulasso)",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [],
+      "elenco": [],
+      "salas": [],
+      "desde": null,
+      "hasta": null,
+      "creditos": [],
+      "fenomeno": "",
+      "clasificacion": []
+    },
+    {
+      "id": "algo-de-ruido-hace-romina-paula-25",
+      "obra": "Algo de ruido hace (Romina Paula)",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [],
+      "elenco": [],
+      "salas": [],
+      "desde": null,
+      "hasta": null,
+      "creditos": [],
+      "fenomeno": "",
+      "clasificacion": []
+    },
+    {
+      "id": "el-tiempo-todo-entero-romina-paula-26",
+      "obra": "El tiempo todo entero (Romina Paula)",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [],
+      "elenco": [],
+      "salas": [],
+      "desde": null,
+      "hasta": null,
+      "creditos": [],
+      "fenomeno": "",
+      "clasificacion": []
+    },
+    {
+      "id": "fauna-romina-paula-27",
+      "obra": "Fauna (Romina Paula)",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [],
+      "elenco": [],
+      "salas": [],
+      "desde": null,
+      "hasta": null,
+      "creditos": [],
+      "fenomeno": "",
+      "clasificacion": []
+    },
+    {
+      "id": "espectaculo-audiovisual-rodante-itdt-1963",
+      "obra": "Espectáculo Audiovisual Rodante ITDT",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1963,
+              1963
+            ]
+          ]
+        }
+      ],
+      "desde": 1963,
+      "hasta": 1963,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "revuelquese-y-viva-1964",
+      "obra": "¡Revuélquese y viva!",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Marta Minujin"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1964,
+              1964
+            ]
+          ]
+        }
+      ],
+      "desde": 1964,
+      "hasta": 1964,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Arte Interactivo",
+        "Performance"
+      ]
+    },
+    {
+      "id": "microsucesos-1964",
+      "obra": "Microsucesos",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Grupo Rodriguez Arias – Jiménez"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1964,
+              1964
+            ]
+          ]
+        }
+      ],
+      "desde": 1964,
+      "hasta": 1964,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "vivo-dito-alberto-greco",
+      "obra": "Vivo-Dito",
+      "autoria": [
+        "Alberto Greco"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Alberto Greco"
+      ],
+      "elenco": [
+        "Alberto Greco"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1964,
+              1964
+            ]
+          ]
+        }
+      ],
+      "desde": 1964,
+      "hasta": 1964,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Arte Interactivo",
+        "Performance"
+      ]
+    },
+    {
+      "id": "danse-bouquet-1965",
+      "obra": "Danse Bouquet",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Ana Kamien (Bailarín/a)",
+        "Marilú Marini (Bailarín/a)"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1965,
+              1965
+            ]
+          ]
+        }
+      ],
+      "desde": 1965,
+      "hasta": 1965,
+      "creditos": [
+        {
+          "rol": "Coreografía",
+          "personas": [
+            "Ana Kamien",
+            "Marilú Marini"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Delia Cancela (Colaboración artística)",
+            "Pablo Mesejean (Colaboración artística)",
+            "Oscar Palacio (Colaboración artística)",
+            "Miguel Ángel Rondano (Colaboración artística)",
+            "Juan Stoppani (Colaboración artística)"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Danza"
+      ]
+    },
+    {
+      "id": "el-desatino-jorge-petraglia",
+      "obra": "El Desatino",
+      "autoria": [
+        "Griselda Gambaro"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Jorge Petraglia"
+      ],
+      "elenco": [
+        "Jorge Petraglia"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1965,
+              1965
+            ]
+          ]
+        }
+      ],
+      "desde": 1965,
+      "hasta": 1965,
+      "creditos": [
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Carlos Distéfano y Ruben Fontana"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "imagenes-del-circo-angel-elizondo",
+      "obra": "Imágenes del Circo",
+      "autoria": [
+        "Angel Elizondo"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Angel Elizondo"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1965,
+              1965
+            ]
+          ]
+        }
+      ],
+      "desde": 1965,
+      "hasta": 1965,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Circo",
+        "Mimo",
+        "Teatro"
+      ]
+    },
+    {
+      "id": "la-menesunda-y-el-batacazo-1965",
+      "obra": "La Menesunda y El Batacazo",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Marta Minujin"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1965,
+              1965
+            ]
+          ]
+        }
+      ],
+      "desde": 1965,
+      "hasta": 1965,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "lutero-jorge-petraglia",
+      "obra": "Lutero",
+      "autoria": [
+        "John Osborne"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Jorge Petraglia"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1965,
+              1965
+            ]
+          ]
+        }
+      ],
+      "desde": 1965,
+      "hasta": 1965,
+      "creditos": [
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Carlos Distéfano y Ruben Fontana"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "no-hay-piedad-para-hamlet-alberto-couste",
+      "obra": "No hay piedad para Hamlet",
+      "autoria": [
+        "Mario Trejo",
+        "Alberto Vanasco",
+        "William Shakespeare (Sobre textos)"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Mario Trejo (Versión)"
+      ],
+      "direccion": [
+        "Alberto Cousté"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1965,
+              1965
+            ]
+          ]
+        }
+      ],
+      "desde": 1965,
+      "hasta": 1965,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "ultra-zum-1965",
+      "obra": "Ultra zum!",
+      "autoria": [
+        "Celia Barbosa"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Beatriz Barbosa",
+        "Celia Barbosa",
+        "Perla Caron",
+        "Estela Cirando",
+        "Martha Coto",
+        "Mirtha Dernisache",
+        "Teresa Donnelly",
+        "Sofía Kantor",
+        "Sergio Mulet",
+        "Magdalena Olivé",
+        "Osvaldo Tossutti",
+        "Estela Zariquiegui"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1965,
+              1965
+            ]
+          ]
+        }
+      ],
+      "desde": 1965,
+      "hasta": 1965,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "mimo-1965",
+      "obra": "Mimo",
+      "autoria": [
+        "La Compañía Argentina de Mimo"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Ángel Elizondo"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1965,
+              1965
+            ]
+          ]
+        }
+      ],
+      "desde": 1965,
+      "hasta": 1965,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Mimo",
+        "Performance"
+      ]
+    },
+    {
+      "id": "jugamos-a-la-banadera-1966",
+      "obra": "¿Jugamos a la bañadera?",
+      "autoria": [
+        "Graciela Martínez"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Roberto Alvarado (Participación)",
+        "Humberto Rivas (Participación)",
+        "Leone Sonino (Participación)",
+        "Néstor Astarita (Músico/a)"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Copi (Ilustración)"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "acerca-de-happenings-1966",
+      "obra": "Acerca de Happenings",
+      "autoria": [
+        "Oscar Masotta"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "artaud-66-1966",
+      "obra": "Artaud 66",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "El Teatro De La Peste"
+          ]
+        },
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Juan Andralis"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "bonino-aclara-ciertas-dudas-1966",
+      "obra": "Bonino aclara ciertas dudas",
+      "autoria": [
+        "Jorge Bonino"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "caperucita-rota-1966",
+      "obra": "Caperucita Rota",
+      "autoria": [
+        "Leopoldo Maler"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Artes Escénicas",
+        "Performance"
+      ]
+    },
+    {
+      "id": "ceophoeus-o-la-arruinacion-1966",
+      "obra": "Ceophoeus o La arruinación",
+      "autoria": [
+        "Hugo Quintán",
+        "Mario Satz"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "dracula-el-vampiro-1966",
+      "obra": "Drácula el vampiro",
+      "autoria": [
+        "Alfredo Rodríguez Arias"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-burlador-1966",
+      "obra": "El Burlador",
+      "autoria": [
+        "Tirso de Molina (Sobre textos)"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Roberto Montero"
+      ],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-nino-envuelto-1966",
+      "obra": "El niño envuelto",
+      "autoria": [
+        "Norman Briski"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "etcetera-etcetera-1966",
+      "obra": "Etcétera, etcétera",
+      "autoria": [
+        "Amanda Castillo"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "hamlet-alberto-couste",
+      "obra": "Hamlet",
+      "autoria": [
+        "William Shakespeare"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Charles Marowitz"
+      ],
+      "direccion": [
+        "Alberto Cousté"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "El Teatro De La Peste"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "help-valentino-1966",
+      "obra": "Help Valentino",
+      "autoria": [
+        "Inés Quesada"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Nora Blay",
+        "Edda Diaz",
+        "Antonio Gasalla",
+        "Carlos Perciavalle"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Payró",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        },
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        },
+        {
+          "sala": "La Recova",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1967,
+      "creditos": [
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Antonio Berni",
+            "Edgardo Giménez",
+            "Dalila Puzzovio",
+            "Carlos Squirru"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Miguel Ángel Rondano"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "la-fiesta-hoy-1966",
+      "obra": "La Fiesta Hoy",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Ana Kamien (Bailarín/a)",
+        "Marilú Marini (Bailarín/a)"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [
+        {
+          "rol": "Coreografía",
+          "personas": [
+            "Ana Kamien",
+            "Marilú Marini"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Danza"
+      ]
+    },
+    {
+      "id": "los-cenci-alberto-couste",
+      "obra": "Los Cenci",
+      "autoria": [
+        "Antonin Artaud"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Alberto Cousté (Traducción)"
+      ],
+      "direccion": [
+        "Alberto Cousté"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "El Teatro De La Peste"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "mens-sana-in-corpore-sano-norman-briski",
+      "obra": "Mens sana in corpore sano",
+      "autoria": [
+        "Carlos Del Peral"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Norman Briski"
+      ],
+      "elenco": [
+        "Martín Adjemián",
+        "Gerardo Chiarella",
+        "Daniel Durán",
+        "Nacha Guevara",
+        "Jorge Maronna",
+        "Gerardo Masana",
+        "Marcos Mundstock",
+        "Jorge Schussheim",
+        "Oscar Viale"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Ariel Rossi"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Gerardo Masana",
+            "Jorge Schussheim"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Ariel Rossi"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "no-happening-1966",
+      "obra": "No happening",
+      "autoria": [
+        "Jacoby",
+        "Costa Y Escari"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "opera-satira-1966",
+      "obra": "Ópera sátira",
+      "autoria": [
+        "Carlos Cutai"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "orlando-furioso-alberto-couste",
+      "obra": "Orlando furioso",
+      "autoria": [
+        "Marques De Sade"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Alberto Cousté"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "El Teatro De La Peste"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "ostinato-1966",
+      "obra": "Ostinato",
+      "autoria": [
+        "Carlos Cutaia",
+        "Rubén De León"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Alfredo Abeijón",
+        "Amelia Botto",
+        "Rodolfo Bruning",
+        "Martha Coto",
+        "Carlos Dulitzky",
+        "Gioia Fiorentino",
+        "Carolina Heredia",
+        "Aída Laib",
+        "Ana María Carro",
+        "Manuel Merino Gutierrez",
+        "Roberto Plate",
+        "Mario Skubin",
+        "Patricia Strata",
+        "Leo Teniolo",
+        "Ana Yolis"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Gioia Fiorentino",
+            "Alejandro Ginert (Maquillaje)"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Carlos Cutaia",
+            "Jose Maria Rodriguez",
+            "Carlos Cutaia (Letras)",
+            "Jose Maria Rodriguez (Letras)"
+          ]
+        },
+        {
+          "rol": "Operación Técnica",
+          "personas": [
+            "Eduardo Esquivel (Jefe de escenario)"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Rubén De León"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Musical"
+      ]
+    },
+    {
+      "id": "severa-vigilancia-alberto-couste",
+      "obra": "Severa vigilancia",
+      "autoria": [
+        "Jean Genet"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Alberto Cousté"
+      ],
+      "direccion": [
+        "Alberto Cousté"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "El Teatro De La Peste"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "simultaneidad-en-simultaneidad-1966",
+      "obra": "Simultaneidad en simultaneidad",
+      "autoria": [
+        "Marta Minujin"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Marta Minujin"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "ugh-1966",
+      "obra": "Ugh!",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Celia Barbosa"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1966,
+              1966
+            ]
+          ]
+        }
+      ],
+      "desde": 1966,
+      "hasta": 1966,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "alfa-omega-y-astartusa-o-la-pluma-suicida-1967",
+      "obra": "Alfa Omega y Astartusa o la pluma suicida",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Grupo De Becarios Del Claem"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "astartusa-o-la-emplumada-suicida-adolfo-batan-puesta-en-escena",
+      "obra": "Astartusa o la emplumada suicida",
+      "autoria": [
+        "Adolfo Batán",
+        "Miguel Ángel Rondano"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Adolfo Batán (Puesta en escena)"
+      ],
+      "elenco": [
+        "Alicia Beatriz Frattini",
+        "Roberto Brando",
+        "Marta Carrizo",
+        "María Cristina Pardo",
+        "Luciana Daelli",
+        "Roger Gibson",
+        "Alejandro Ginert",
+        "Teresa Grillé",
+        "Nita Gro",
+        "Ana María Cuevas",
+        "Daniel Suárez Marzal",
+        "Silvia Vainberg",
+        "Mercedes Alas (Músico/a)",
+        "Marlene Migliari (Músico/a)",
+        "Florencio Posadas (Músico/a)"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Roger Gibson"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Roger Gibson"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Carlos Mathus"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Miguel Ángel Rondano",
+            "Adolfo Batán (Letras)",
+            "Miguel Ángel Rondano (Letras)"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Musical"
+      ]
+    },
+    {
+      "id": "aventuras-1-y-2-1967",
+      "obra": "Aventuras 1 y 2",
+      "autoria": [
+        "Alfredo Arias"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "beat-beat-beatles-mixed-media-show-1967",
+      "obra": "Beat, Beat, Beatles (Mixed Media Show)",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Daniel Armesto",
+        "Roberto Jacoby",
+        "Miguel A. Telechea"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "casa-una-hora-1-4-1967",
+      "obra": "Casa una hora 1/4",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Grupo Lobo"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "crash-oscar-araiz",
+      "obra": "Crash",
+      "autoria": [
+        "Oscar Araiz"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Oscar Araiz"
+      ],
+      "elenco": [
+        "Oscar Araiz",
+        "José C. Campietelli",
+        "Esther Ferrando",
+        "Lía Jelín",
+        "María Julia Bertotto",
+        "Horacio Pedrazzini",
+        "Ana María Stekelman"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "María Luisa Alvarado",
+            "Dante Bertini",
+            "María Julia Bertotto",
+            "Susana Otero Leal"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Carlos Mathus"
+          ]
+        },
+        {
+          "rol": "Coreografía",
+          "personas": [
+            "Oscar Araiz"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Roberto Alvarado (Diapositivas)",
+            "Humberto Rivas (Diapositivas)"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Danza"
+      ]
+    },
+    {
+      "id": "cuarto-de-espejos-carlos-mathus",
+      "obra": "Cuarto de espejos",
+      "autoria": [
+        "Carlos Mathus"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Carlos Mathus"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Ariel Bianco"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Ariel Bianco"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "danza-ya-1967",
+      "obra": "Danza ya",
+      "autoria": [
+        "Susana Zimmermann"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Danza"
+      ]
+    },
+    {
+      "id": "el-bano-de-los-pajaros-augusto-fernandes",
+      "obra": "El baño de los pájaros",
+      "autoria": [
+        "Leonard Melfi"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Alberto Ure (Traducción)"
+      ],
+      "direccion": [
+        "Augusto Fernandes"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-helicoptero-1967",
+      "obra": "El helicóptero",
+      "autoria": [
+        "Oscar Masotta"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "el-paseo-de-los-domingos-jaime-kogan",
+      "obra": "El paseo de los domingos",
+      "autoria": [
+        "Georges Michel"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Emilio A. Stevanovitch (Traducción)"
+      ],
+      "direccion": [
+        "Jaime Kogan"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Equipo Teatral Porteño"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-timon-de-atenas-roberto-villanueva",
+      "obra": "El timón de Atenas",
+      "autoria": [
+        "William Shakespeare"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Roberto Villanueva",
+        "Astrana Marín (Traducción)"
+      ],
+      "direccion": [
+        "Roberto Villanueva"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "historia-de-un-soldado-carlos-mathus",
+      "obra": "Historia de un soldado",
+      "autoria": [
+        "C.f. Ramuz"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Armando Krieger",
+        "José Krieger (Traducción)"
+      ],
+      "direccion": [
+        "Carlos Mathus"
+      ],
+      "elenco": [
+        "Ariel Bianco",
+        "Héctor Cobas",
+        "Arnaldo Colombaroli",
+        "Rolando Escobar",
+        "Gui Gallardo",
+        "Violeta Janeiro",
+        "Marcos Mundstock",
+        "Rubén Valdéz"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Ariel Bianco (Ambientación)"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Igor Stravinsky",
+            "Armando Krieger (Dirección musical)"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Musical"
+      ]
+    },
+    {
+      "id": "hola-1967",
+      "obra": "Hola",
+      "autoria": [
+        "Augusto Fernandes"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "i-musicisti-y-las-operas-historicas-1967",
+      "obra": "I musicisti y las óperas históricas",
+      "autoria": [
+        "Carlos Del Peral",
+        "Marcos Mundstock",
+        "Raúl Puig",
+        "Jorge Schussheim"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Daniel Durán",
+        "Horacio López",
+        "Guillermo Marín",
+        "Jorge Maronna",
+        "Gerardo Masana",
+        "Marcos Mundstock",
+        "Carlos Nuñez Cortes",
+        "Ana María Osorio",
+        "Raúl Puig",
+        "Daniel Rabinovich",
+        "Jorge Schussheim",
+        "Carlo Mangiagalli (Músico/a)",
+        "Gerardo Masana (Músico/a)",
+        "Carlos Nuñez Cortes (Músico/a)",
+        "Jorge Schussheim (Músico/a)"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Les Luthiers"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Humor"
+      ]
+    },
+    {
+      "id": "imagenes-de-un-tiempo-muy-largo-augusto-fernandes",
+      "obra": "Imágenes de un tiempo muy largo",
+      "autoria": [
+        "Ethel Agostino",
+        "Agustín Alezzo",
+        "Augusto Fernandes",
+        "Augusto Fernandes (Idea)"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Augusto Fernandes"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "María Julia Bertotto",
+            "Jorge Sarudansky"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "María Julia Bertotto",
+            "Jorge Sarudansky"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Víctor Proncet"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "les-luthiers-cuentan-la-opera-marcos-mundstock-puesta-en-escena",
+      "obra": "Les Luthiers Cuentan la Ópera",
+      "autoria": [
+        "Marcos Mundstock"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Marcos Mundstock (Puesta en escena)"
+      ],
+      "elenco": [
+        "Mario Candel",
+        "Liz Henri",
+        "Armando Krieger",
+        "Victor Laplace",
+        "Jorge Maronna",
+        "Gerardo Masana",
+        "Marcos Mundstock",
+        "Daniel Rabinovich",
+        "Bety Elizalde (Voz en Off)",
+        "Marcos Mundstock (Voz en Off)"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Les Luthiers"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Rolando Fabian",
+            "Gerardo Masana"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Rolando Fabian"
+          ]
+        },
+        {
+          "rol": "Realización de Vestuario",
+          "personas": [
+            "Jorge Micheli"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Carlos Mathus"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Carlos Iraldi (Luthier)",
+            "Jorge Maronna",
+            "Gerardo Masana"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Mario Farber"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Humor"
+      ]
+    },
+    {
+      "id": "libertad-y-otras-intoxicaciones-1967",
+      "obra": "Libertad y otras intoxicaciones",
+      "autoria": [
+        "Creación Colectiva",
+        "Mario Trejo"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "los-siameses-roberto-villanueva",
+      "obra": "Los siameses",
+      "autoria": [
+        "Griselda Gambaro"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Roberto Villanueva"
+      ],
+      "elenco": [
+        "Enrique Áriman",
+        "Alberto Busaid",
+        "Miguel Ángel Castro",
+        "Jorge Fiszon",
+        "Carlos Marchi",
+        "Jorge Petraglia",
+        "Roberto Villanueva"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Juan Carlos Distéfano"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Juan Carlos Distéfano"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "oh-casta-diva-1967",
+      "obra": "Oh casta diva",
+      "autoria": [
+        "Ana Kamien",
+        "Milka Truol"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Danza"
+      ]
+    },
+    {
+      "id": "timon-de-atenas-1967",
+      "obra": "Timón de Atenas",
+      "autoria": [
+        "Roberto Villanueva"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1967,
+              1967
+            ]
+          ]
+        }
+      ],
+      "desde": 1967,
+      "hasta": 1967,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "asfixiones-o-enunciados-1968",
+      "obra": "Asfixiones o enunciados",
+      "autoria": [
+        "Jorge Bonino"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-primero-que-llega-carlos-mathus",
+      "obra": "El primero que llega",
+      "autoria": [
+        "Carlos Mathus"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Carlos Mathus"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Tim Teatro"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Ariel Bianco"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Marcos Munstock"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "futura-1968",
+      "obra": "Futura",
+      "autoria": [
+        "Alfredo Arias"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "la-duquesa-de-amalfi-y-krapp-o-la-ultima-cinta-magnetica-1968",
+      "obra": "La duquesa de Amalfi y Krapp, o la última cinta magnética",
+      "autoria": [
+        "Jorge Petraglia"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "la-historia-del-soldado-carlos-mathus",
+      "obra": "La historia del soldado",
+      "autoria": [
+        "Charles-Ferdinand Ramuz"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "José Krieger (Traducción)"
+      ],
+      "direccion": [
+        "Carlos Mathus"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [
+        {
+          "rol": "Música",
+          "personas": [
+            "Igor Stravinsky",
+            "Armando Krieger (Dirección musical)"
+          ]
+        },
+        {
+          "rol": "Coreografía",
+          "personas": [
+            "Ariel Bianco"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "la-orestiada-1968",
+      "obra": "La Orestíada",
+      "autoria": [
+        "Esquilo"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Teatro Del Despojamiento"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "los-esperapalomas-juan-carlos-uviedo",
+      "obra": "Los esperapalomas",
+      "autoria": [
+        "Juan Carlos Uviedo"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Juan Carlos Uviedo"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Instituto Torcuato Di Tella"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Carlos Giudicessi"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Carlos Giudicessi"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "los-maderos-de-san-juan-1968",
+      "obra": "Los Maderos de San Juan",
+      "autoria": [
+        "Berta Roth"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "love-and-song-1968",
+      "obra": "Love and Song",
+      "autoria": [
+        "Alfredo Arias"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Marcial Berro",
+        "Facundo Bo",
+        "Marucha Bo",
+        "Jorge Ceonfanti",
+        "Marta Esviza",
+        "Marilú Marini",
+        "Joel Novoa",
+        "Horacio Pedrazzini",
+        "Ellen Plate",
+        "Roberto Plate",
+        "Juan Stoppani"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [
+        {
+          "rol": "Música",
+          "personas": [
+            "Carlos Cutaia"
+          ]
+        },
+        {
+          "rol": "Coreografía",
+          "personas": [
+            "Marilú Marini"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Musical"
+      ]
+    },
+    {
+      "id": "macbeth-macbeth-1968",
+      "obra": "Macbeth, Macbeth",
+      "autoria": [
+        "Roberto Favre"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "nacha-de-noche-1968",
+      "obra": "Nacha de noche",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Nacha Guevara"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Musical"
+      ]
+    },
+    {
+      "id": "oh-solida-carne-celia-barbosa",
+      "obra": "Oh, sólida carne",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Celia Barbosa"
+      ],
+      "elenco": [
+        "Eduardo Baldani",
+        "Tomás Del Cerro",
+        "Alicia Meliani",
+        "Héctor Sandoval"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [
+        {
+          "rol": "Operación Técnica",
+          "personas": [
+            "Daniel Armesto (Sonido)"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "José Santiso (Video)",
+            "Santantonin"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Federico Klemm"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "opera-de-viena-godard-1968",
+      "obra": "Opera de Viena/Godard",
+      "autoria": [
+        "Mario Trejo"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "poesia-ahora-1968",
+      "obra": "Poesía ahora",
+      "autoria": [
+        "Roberto Villanueva"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [
+        {
+          "rol": "Diseño Gráfico",
+          "personas": [
+            "Juan Carlos Distéfano"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "por-estar-aqui-este-obrero-cobra-el-doble-de-lo-que-recibiria-por-ocho-horas-de-su-trabajo-oscar-bony",
+      "obra": "Por estar aquí este obrero cobra el doble de lo que recibiría por ocho horas de su trabajo",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Oscar Bony"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "retrato-de-sigmund-freud-1968",
+      "obra": "Retrato de Sigmund Freud",
+      "autoria": [
+        "Alfredo Arias"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "tiempo-lobo-1968",
+      "obra": "Tiempo Lobo",
+      "autoria": [
+        "Creación Colectiva",
+        "Carlos Trafic"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Grupo Lobo"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "ubu-encadenado-1968",
+      "obra": "Ubú encadenado",
+      "autoria": [
+        "Alfred Jarry",
+        "Roberto Villanueva"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1968,
+              1968
+            ]
+          ]
+        }
+      ],
+      "desde": 1968,
+      "hasta": 1968,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "anastasia-querida-roberto-villanueva-puesta-en-escena",
+      "obra": "Anastasia querida",
+      "autoria": [
+        "George Brasens",
+        "Jorge de la Vega",
+        "Lope De Vega",
+        "Griselda Gambaro",
+        "Tom Lehrer",
+        "Ramos Merilla",
+        "Ernesto Schoo",
+        "Boris Vian"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Roberto Villanueva (Puesta en escena)"
+      ],
+      "elenco": [
+        "Nacha Guevara"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Jorge Sarudiansky (Ambientación)"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Jorge Rubén Poggi"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Alberto Favero (Dirección musical)"
+          ]
+        },
+        {
+          "rol": "Coreografía",
+          "personas": [
+            "Antoinette San Martín"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Musical"
+      ]
+    },
+    {
+      "id": "blancanieves-y-los-7-pecados-capitales-marcos-mundstock",
+      "obra": "Blancanieves y los 7 pecados capitales",
+      "autoria": [
+        "Marcos Mundstock"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Marcos Mundstock"
+      ],
+      "elenco": [
+        "Moyra Bártoli",
+        "Julio López",
+        "Marcos Mundstock",
+        "Coco Pérez",
+        "Liliana Piedeferri",
+        "Alicia Rosendorn",
+        "Bety Elizalde (Voz en Off)",
+        "Marcos Mundstock (Voz en Off)"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Les Luthiers"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Rolando Fabian"
+          ]
+        },
+        {
+          "rol": "Realización de Vestuario",
+          "personas": [
+            "Jorge Micheli"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Carlos Iraldi (Luthier)",
+            "Jorge Maronna",
+            "Gerardo Masana",
+            "Carlos Nuñez",
+            "Gerardo Masana (Dirección musical)"
+          ]
+        },
+        {
+          "rol": "Operación Técnica",
+          "personas": [
+            "Walter Guth (Sonido)",
+            "Enrique Jorgensen (Sonido)"
+          ]
+        },
+        {
+          "rol": "Coreografía",
+          "personas": [
+            "Luis Fischer Quintana"
+          ]
+        },
+        {
+          "rol": "Fotografía",
+          "personas": [
+            "Roberto Alvarado",
+            "Humberto Rivas",
+            "Mariana Romandini"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Enrique Abbate",
+            "María Isabel Kacs",
+            "Alicia Pellicciota"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Humor"
+      ]
+    },
+    {
+      "id": "canciones-de-fogueo-1969",
+      "obra": "Canciones de fogueo",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Poni Macharvegas"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Musical"
+      ]
+    },
+    {
+      "id": "canciones-en-informalidad-1969",
+      "obra": "Canciones en informalidad",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Jorge de la Vega",
+        "Marikena Monti",
+        "Jorge Schusshem"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Musical"
+      ]
+    },
+    {
+      "id": "dies-irae-1969",
+      "obra": "Dies Irae",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [
+        {
+          "rol": "Coreografía",
+          "personas": [
+            "Susana Zimmermann"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "espectaculos-beat-1969",
+      "obra": "Espectáculos beat",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "fuego-asoma-jose-maria-polantonio",
+      "obra": "Fuego asoma",
+      "autoria": [
+        "José María Polantonio",
+        "Luis Verdi"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "José María Polantonio"
+      ],
+      "elenco": [
+        "Mirta Alcántara",
+        "Monica Escudero",
+        "Marcos Muñoz",
+        "Jorge Pulpeiro",
+        "Eliseo Rey",
+        "Alberto Segado",
+        "Luis Verdi",
+        "Cora Yesiot"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "David Graiver"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Susana Murúa"
+          ]
+        },
+        {
+          "rol": "Iluminación",
+          "personas": [
+            "Carlos Delú"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Jorge Schussheim (Letras)"
+          ]
+        },
+        {
+          "rol": "Operación Técnica",
+          "personas": [
+            "Fernando Von Reichenbach (Sonido)"
+          ]
+        },
+        {
+          "rol": "Coreografía",
+          "personas": [
+            "Lía Jelín"
+          ]
+        },
+        {
+          "rol": "Asistencia de Dirección",
+          "personas": [
+            "Giselle Casares"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Musical",
+        "Teatro"
+      ]
+    },
+    {
+      "id": "la-duquesa-d-aca-1969",
+      "obra": "La duquesa D'Acá",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Humor",
+        "Artes Escénicas"
+      ]
+    },
+    {
+      "id": "las-nubes-julian-romeo",
+      "obra": "Las Nubes",
+      "autoria": [
+        "Aristófanes"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Julián Romeo"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "leonce-y-lena-alberto-alvarez",
+      "obra": "Leonce y Lena",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Alberto Alvarez"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "los-enanos-jorge-petraglia",
+      "obra": "Los enanos",
+      "autoria": [
+        "Harold Pinter"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Manuel Barberá (Traducción)"
+      ],
+      "direccion": [
+        "Jorge Petraglia"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "oye-humanidad-iris-scaccheri",
+      "obra": "Oye Humanidad",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Iris Scaccheri"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "Teatro San Martin",
+          "periodos": [
+            [
+              1973,
+              1973
+            ]
+          ]
+        },
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1973,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Danza"
+      ]
+    },
+    {
+      "id": "prune-flat-ciruela-chata-1969",
+      "obra": "Prune Flat (Ciruela Chata)",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Marta Minujin"
+      ],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [
+        "Marucha Bo",
+        "Marilú Marini",
+        "Marta Minujin"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "tiempo-de-fregar-roberto-villanueva",
+      "obra": "Tiempo de Fregar",
+      "autoria": [
+        "Tiempo Lobo"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Roberto Villanueva"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1969,
+              1969
+            ]
+          ]
+        }
+      ],
+      "desde": 1969,
+      "hasta": 1969,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Grupo Lobo"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "ceremonias-1970",
+      "obra": "Ceremonias",
+      "autoria": [
+        "Susana Zimmermann"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Centro de Experimentación Audiovisual (ITDT)"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1970,
+              1970
+            ]
+          ]
+        }
+      ],
+      "desde": 1970,
+      "hasta": 1970,
+      "creditos": [],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "espectatraje-gioia-fiorentino",
+      "obra": "Espectatraje",
+      "autoria": [
+        "Gioia Fiorentino"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Gioia Fiorentino"
+      ],
+      "elenco": [
+        "Jeanine De Manet",
+        "Liliana Fernández Blanco",
+        "Gioia Fiorentino",
+        "Marilú Marini",
+        "Marcia Moreto"
+      ],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1970,
+              1970
+            ]
+          ]
+        }
+      ],
+      "desde": 1970,
+      "hasta": 1970,
+      "creditos": [
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Gioia Fiorentino"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Carlos Cutaia",
+            "Gioia Fiorentino (Letras)"
+          ]
+        },
+        {
+          "rol": "Coreografía",
+          "personas": [
+            "Marilú Marini"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Musical"
+      ]
+    },
+    {
+      "id": "orquideas-para-tina-muerta-marcos-arocena",
+      "obra": "Orquídeas para Tina muerta",
+      "autoria": [
+        "Marcos Arocena"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Marcos Arocena"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "ITDT",
+          "periodos": [
+            [
+              1970,
+              1970
+            ]
+          ]
+        }
+      ],
+      "desde": 1970,
+      "hasta": 1970,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Instituto Torcuato Di Tella"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Edgardo Giménez"
+          ]
+        },
+        {
+          "rol": "Música",
+          "personas": [
+            "Miguel Ángel Rondano"
+          ]
+        }
+      ],
+      "fenomeno": "Centro de Experimentación Audiovisual (CEA) - Instituto Torcuato Di Tella (ITDT)",
+      "clasificacion": [
+        "Musical"
+      ]
+    },
+    {
+      "id": "tres-mujeres-descontroladas-parakultural",
+      "obra": "Tres Mujeres Descontroladas",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Alejandro Urdapilleta",
+        "Humberto Tortonese"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1985,
+              1985
+            ]
+          ]
+        }
+      ],
+      "desde": 1985,
+      "hasta": 1985,
+      "creditos": [],
+      "fenomeno": "",
+      "clasificacion": [
+        "Clown",
+        "Performance",
+        "Poesía",
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-perro-parakultural",
+      "obra": "El perro",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Vivi Tellas"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1985,
+              1985
+            ]
+          ]
+        }
+      ],
+      "desde": 1985,
+      "hasta": 1985,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance",
+        "Teatro"
+      ]
+    },
+    {
+      "id": "esta-me-la-vas-a-pagar-parakultural",
+      "obra": "¡Esta me la vas a pagar!",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Alfredo Arbiser",
+        "Gerardo Baamonde",
+        "Omar Chabán",
+        "Sergio De Loof",
+        "Beby Pereyra Gez",
+        "Divina Gloria",
+        "Carlos Lipsic",
+        "Verónica Llinás",
+        "Dorys Night",
+        "Fernando Noy",
+        "Sandro Nunziatta",
+        "Olkar Ramírez",
+        "Antonio Salieri",
+        "Vivi Tellas",
+        "Tino Tinto",
+        "Omar Viola",
+        "Luis Ziembrowski",
+        "Sandra Zúñiga"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "El Clú Del Claun"
+          ]
+        }
+      ],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "cristobal-i-parakultural",
+      "obra": "Cristóbal I",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Beby Pereyra Gez",
+        "Olga Nagy",
+        "Fernando Noy"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "cristobal-ii-la-radio-parakultural",
+      "obra": "Cristóbal II (La radio)",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Beby Pereyra Gez",
+        "Olga Nagy",
+        "Fernando Noy"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "cristobal-iii-los-modelitos-parakultural",
+      "obra": "Cristóbal III (los modelitos)",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Beby Pereyra Gez",
+        "Olga Nagy",
+        "Fernando Noy"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "cristobal-iv-parakultural",
+      "obra": "Cristóbal IV",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Beby Pereyra Gez",
+        "Olga Nagy",
+        "Fernando Noy"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "dame-la-otra-parakultural",
+      "obra": "Dame la otra",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Olga Nagy"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "el-barco-partio-parakultural",
+      "obra": "El barco partió",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Humberto Tortonese"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "el-beso-parakultural",
+      "obra": "El beso",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Rosario Bléfari"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "el-calzon-de-yolanda-lopez-parakultural",
+      "obra": "El calzón de Yolanda López",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Alejandro Urdapilleta"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "el-hablar-parakultural",
+      "obra": "El hablar",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Diana Baxter",
+        "Hernán Gene",
+        "Claudia Groesman"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "el-murcielago-parakultural",
+      "obra": "El murciélago",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Humberto Tortonese"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "el-payasito-parakultural",
+      "obra": "El Payasito",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Humberto Tortonese"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "espanolada-parakultural",
+      "obra": "Españolada",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Humberto Tortonese"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "la-rosa-negra-parakultural",
+      "obra": "La Rosa Negra",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Humberto Tortonese"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "las-cenizas-del-alma-parakultural",
+      "obra": "Las cenizas del alma",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Humberto Tortonese",
+        "Alejandro Urdapilleta"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "las-cuatro-parakultural",
+      "obra": "Las cuatro",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Humberto Tortonese"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "las-culinarias-parakultural",
+      "obra": "Las culinarias",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Humberto Tortonese",
+        "Alejandro Urdapilleta"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "las-poetisas-i-y-ii-parakultural",
+      "obra": "Las Poetisas I y II",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Humberto Tortonese",
+        "Alejandro Urdapilleta"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "magdalena-i-y-ii-parakultural",
+      "obra": "Magdalena I y II",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Humberto Tortonese",
+        "Alejandro Urdapilleta"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "marilyn-parakultural",
+      "obra": "Marilyn",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "María José Gabin",
+        "Jorge Garcia"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "pobre-marilyn-parakultural",
+      "obra": "Pobre Marilyn",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Alejandro Urdapilleta"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "speed-parakultural",
+      "obra": "Speed",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Pablo Dreizik",
+        "Beby Pereyra Gez",
+        "Alberto Laiseca",
+        "Fernando Noy"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "streap-de-tres-parakultural",
+      "obra": "Streap de tres",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Humberto Tortonese",
+        "Alejandro Urdapilleta"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "ursula-uldru-parakultural",
+      "obra": "Ursula Uldru",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Batato Barea",
+        "Alejandro Urdapilleta"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Performance"
+      ]
+    },
+    {
+      "id": "las-banaderitas-parakultural",
+      "obra": "Las Bañaderitas",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Las Gambas al Ajillo (Alejandra Flechner",
+        "Verónica Llinás",
+        "Laura Markert y Vivi Pérez)"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1986,
+              1986
+            ]
+          ]
+        }
+      ],
+      "desde": 1986,
+      "hasta": 1986,
+      "creditos": [],
+      "fenomeno": "",
+      "clasificacion": []
+    },
+    {
+      "id": "la-sarmientina-parakultural",
+      "obra": "La Sarmientina",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Las Gambas al Ajillo (Alejandra Flechner",
+        "Verónica Llinás",
+        "Laura Markert y Vivi Pérez)"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1987,
+              1987
+            ]
+          ]
+        }
+      ],
+      "desde": 1987,
+      "hasta": 1987,
+      "creditos": [],
+      "fenomeno": "",
+      "clasificacion": []
+    },
+    {
+      "id": "mujeres-maltratadas-parakultural",
+      "obra": "Mujeres Maltratadas",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [
+        "Las Gambas al Ajillo (Alejandra Flechner",
+        "Verónica Llinás",
+        "Laura Markert y Vivi Pérez)"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1988,
+              1988
+            ]
+          ]
+        }
+      ],
+      "desde": 1988,
+      "hasta": 1988,
+      "creditos": [],
+      "fenomeno": "",
+      "clasificacion": []
+    },
+    {
+      "id": "ultima-gran-fecha-en-el-parakultural-parakultural",
+      "obra": "Última gran fecha en el Parakultural",
+      "autoria": [],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Parakultural"
+      ],
+      "elenco": [],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1990,
+              1990
+            ]
+          ]
+        }
+      ],
+      "desde": 1990,
+      "hasta": 1990,
+      "creditos": [],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Teatro",
+        "Otros géneros"
+      ]
+    },
+    {
+      "id": "la-aurora-en-copacabana-hernan-gene",
+      "obra": "La aurora en Copacabana",
+      "autoria": [
+        "Pedro Calderón de la Barca"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [
+        "Hernán Gene"
+      ],
+      "direccion": [
+        "Hernán Gene"
+      ],
+      "elenco": [
+        "Eduardo Bertoglio",
+        "Horacio Gabin",
+        "Daniel Miranda",
+        "Susú Olivares",
+        "Rubén Panunzio"
+      ],
+      "salas": [
+        {
+          "sala": "Parakultural",
+          "periodos": [
+            [
+              1992,
+              1992
+            ]
+          ]
+        }
+      ],
+      "desde": 1992,
+      "hasta": 1992,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "La Cuadrilla"
+          ]
+        },
+        {
+          "rol": "Escenografía",
+          "personas": [
+            "Marta Albertinazzi"
+          ]
+        },
+        {
+          "rol": "Vestuario",
+          "personas": [
+            "Marta Albertinazzi"
+          ]
+        }
+      ],
+      "fenomeno": "Parakultural",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "papa-querido-luis-agustoni",
+      "obra": "Papá querido",
+      "autoria": [
+        "Aída Bortnik"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Luis Agustoni"
+      ],
+      "elenco": [
+        "Beatriz Matar",
+        "Arturo Bonín",
+        "Mirtha Busnelli",
+        "Miguel Terni"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Abierto",
+          "periodos": [
+            [
+              1981,
+              1981
+            ]
+          ]
+        }
+      ],
+      "desde": 1981,
+      "hasta": 1981,
+      "creditos": [],
+      "fenomeno": "Teatro Abierto",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "gris-de-ausencia-carlos-gandolfo",
+      "obra": "Gris de ausencia",
+      "autoria": [
+        "Roberto Cossa"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Carlos Gandolfo"
+      ],
+      "elenco": [
+        "Pepe Soriano",
+        "Luis Brandoni",
+        "Osvaldo de Marco",
+        "Adela Gleiger",
+        "Elvira Vicario"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Abierto",
+          "periodos": [
+            [
+              1981,
+              1981
+            ]
+          ]
+        }
+      ],
+      "desde": 1981,
+      "hasta": 1981,
+      "creditos": [],
+      "fenomeno": "Teatro Abierto",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-que-me-toca-es-un-chancho-jose-bove",
+      "obra": "El que me toca es un chancho",
+      "autoria": [
+        "Alberto Drago"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "José Bove"
+      ],
+      "elenco": [
+        "Leonor Manso",
+        "Humberto Serrano",
+        "Adolfo Yanelli",
+        "Norberto González",
+        "Nora Cullen",
+        "Lucrecia Capello",
+        "Susana Salerno",
+        "Roberto Ibáñez",
+        "Maximiliano Paz",
+        "Clara Vacaro",
+        "Osvaldo Messina"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Abierto",
+          "periodos": [
+            [
+              1981,
+              1981
+            ]
+          ]
+        }
+      ],
+      "desde": 1981,
+      "hasta": 1981,
+      "creditos": [],
+      "fenomeno": "Teatro Abierto",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "mi-obelisco-y-yo-enrique-laportilla",
+      "obra": "Mi obelisco y yo",
+      "autoria": [
+        "Osvaldo Dragún"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Enrique Laportilla"
+      ],
+      "elenco": [
+        "Manuel Callau",
+        "Salo Pasik",
+        "Zelmar Gueñol",
+        "Hugo Barracos",
+        "Néstor Maestro",
+        "Omar Fanucci",
+        "Azul Quirós",
+        "Alicia Ceboli",
+        "Diana Machado",
+        "Noemí Traktemberg",
+        "Jesús Berenguer",
+        "Graciela Juárez",
+        "Roberto Rego",
+        "Emilio Bardi",
+        "Patricia Lande",
+        "Mónica Filippa"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Abierto",
+          "periodos": [
+            [
+              1981,
+              1981
+            ]
+          ]
+        }
+      ],
+      "desde": 1981,
+      "hasta": 1981,
+      "creditos": [],
+      "fenomeno": "Teatro Abierto",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "for-export-carlos-catalano",
+      "obra": "For export",
+      "autoria": [
+        "Patricio Esteve"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Carlos Catalano"
+      ],
+      "elenco": [
+        "Cacho Espíndola",
+        "Susana Delgado",
+        "Aarón Korz",
+        "Fredy Sosa",
+        "Antonio Bax",
+        "Marta Degracia",
+        "Mónica Estévez"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Abierto",
+          "periodos": [
+            [
+              1981,
+              1981
+            ]
+          ]
+        }
+      ],
+      "desde": 1981,
+      "hasta": 1981,
+      "creditos": [],
+      "fenomeno": "Teatro Abierto",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "el-16-de-octubre-alberto-ure",
+      "obra": "El 16 de octubre",
+      "autoria": [
+        "Elio Gallipoli"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Alberto Ure"
+      ],
+      "elenco": [
+        "Roberto Martínez",
+        "Ricardo Goldman",
+        "María Elena Mobi",
+        "Tina Serrano"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Abierto",
+          "periodos": [
+            [
+              1981,
+              1981
+            ]
+          ]
+        }
+      ],
+      "desde": 1981,
+      "hasta": 1981,
+      "creditos": [],
+      "fenomeno": "Teatro Abierto",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "decir-si-jorge-petraglia",
+      "obra": "Decir sí",
+      "autoria": [
+        "Griselda Gambaro"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Jorge Petraglia"
+      ],
+      "elenco": [
+        "Jorge Petraglia",
+        "Leal Rey"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Abierto",
+          "periodos": [
+            [
+              1981,
+              1981
+            ]
+          ]
+        }
+      ],
+      "desde": 1981,
+      "hasta": 1981,
+      "creditos": [],
+      "fenomeno": "Teatro Abierto",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "cositas-mias-villanueva-cosse",
+      "obra": "Cositas mías",
+      "autoria": [
+        "Jorge García Alonso"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Villanueva Cosse"
+      ],
+      "elenco": [
+        "Roberto Castro",
+        "Mirtha Busnelli",
+        "Alberto Segado",
+        "Liliana Abayieva",
+        "Adriana Colombo",
+        "José Luis Fernández",
+        "Fernanda Nucci"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Abierto",
+          "periodos": [
+            [
+              1981,
+              1981
+            ]
+          ]
+        }
+      ],
+      "desde": 1981,
+      "hasta": 1981,
+      "creditos": [],
+      "fenomeno": "Teatro Abierto",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "lejana-tierra-prometida-omar-grasso",
+      "obra": "Lejana tierra prometida",
+      "autoria": [
+        "Ricardo Halac"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Omar Grasso"
+      ],
+      "elenco": [
+        "Víctor Laplace",
+        "Virginia Lago",
+        "Norberto Díaz",
+        "Norma Ibarra",
+        "Rita Cortese"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Abierto",
+          "periodos": [
+            [
+              1981,
+              1981
+            ]
+          ]
+        }
+      ],
+      "desde": 1981,
+      "hasta": 1981,
+      "creditos": [],
+      "fenomeno": "Teatro Abierto",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "la-cortina-de-abalorios-juan-cosin",
+      "obra": "La cortina de abalorios",
+      "autoria": [
+        "Ricardo Monti"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Juan Cosín"
+      ],
+      "elenco": [
+        "Patricio Contreras",
+        "Cipe Lincovsky",
+        "Juan Manuel Tenuta",
+        "Miguel Guerberof"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Abierto",
+          "periodos": [
+            [
+              1981,
+              1981
+            ]
+          ]
+        }
+      ],
+      "desde": 1981,
+      "hasta": 1981,
+      "creditos": [],
+      "fenomeno": "Teatro Abierto",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "coronacion-julio-ordano",
+      "obra": "Coronación",
+      "autoria": [
+        "Roberto Perinelli"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Julio Ordano"
+      ],
+      "elenco": [
+        "Regine Lamm",
+        "Lulú Márquez",
+        "Patricia Kraly"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Abierto",
+          "periodos": [
+            [
+              1981,
+              1981
+            ]
+          ]
+        }
+      ],
+      "desde": 1981,
+      "hasta": 1981,
+      "creditos": [],
+      "fenomeno": "Teatro Abierto",
+      "clasificacion": [
+        "Teatro"
+      ]
+    },
+    {
+      "id": "chau-rubia-francisco-javier",
+      "obra": "Chau, Rubia",
+      "autoria": [
+        "Víctor Pronzato"
+      ],
+      "descripcionAutor": "",
+      "adaptacion": [],
+      "direccion": [
+        "Francisco Javier"
+      ],
+      "elenco": [
+        "Víctor Bruno",
+        "María Concepción César",
+        "Elsa Berenguer",
+        "Julián Howard",
+        "Román Caracciolo",
+        "Roberto Saiz",
+        "Santiago Siccone",
+        "Carlos Mateucci",
+        "Víctor Hugo Carrizo",
+        "Carlos Dalé",
+        "Daniel Blanc",
+        "Carlos Menaz",
+        "Carlos Vicente",
+        "Guillermo Karusso",
+        "Jerónimo Iturralde",
+        "Eduardo Magne",
+        "Ariel Armony",
+        "Alfredo Galipó",
+        "Gerardo Arenas",
+        "Rodolfo Romano",
+        "Mariano Viviani",
+        "Adolfo Cherubino",
+        "Enrique Box",
+        "Hugo Becerra",
+        "Jorge Alves"
+      ],
+      "salas": [
+        {
+          "sala": "Teatro Abierto",
+          "periodos": [
+            [
+              1981,
+              1981
+            ]
+          ]
+        }
+      ],
+      "desde": 1981,
+      "hasta": 1981,
+      "creditos": [
+        {
+          "rol": "Producción General",
+          "personas": [
+            "Grupo Los Volatineros"
+          ]
+        }
+      ],
+      "fenomeno": "Teatro Abierto",
+      "clasificacion": [
+        "Teatro"
+      ]
+    }
+  ]
+}
